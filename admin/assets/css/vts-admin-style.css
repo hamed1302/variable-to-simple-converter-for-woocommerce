@@ -1,0 +1,169 @@
+/* VTS Converter Admin Styles */
+
+/* --- General Feedback Containers --- */
+#vts_single_conversion_feedback,
+#vts_bulk_conversion_feedback {
+    margin-top: 15px;
+    padding: 0; /* Remove default padding if any, handle with notice classes */
+}
+
+/* WordPress-like Notices within our feedback containers */
+#vts_single_conversion_feedback .notice,
+#vts_bulk_conversion_feedback .notice {
+    padding: 12px; /* Standard WP notice padding */
+    margin-bottom: 15px; /* Spacing below notice */
+    border-left-width: 4px;
+    border-left-style: solid;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+#vts_single_conversion_feedback .notice p,
+#vts_bulk_conversion_feedback .notice p {
+    margin-top: 0; /* Reset paragraph margin if it's the first child */
+    margin-bottom: 0.5em; /* Space between paragraphs in notice */
+    padding: 0;
+    line-height: 1.6;
+}
+#vts_single_conversion_feedback .notice p:last-child,
+#vts_bulk_conversion_feedback .notice p:last-child {
+    margin-bottom: 0;
+}
+
+
+#vts_single_conversion_feedback .notice h4,
+#vts_bulk_conversion_feedback .notice h4 {
+    margin: 0 0 8px 0;
+    padding: 0;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+/* Styling for lists within feedback messages */
+#vts_single_conversion_feedback ul,
+#vts_bulk_conversion_feedback ul {
+    list-style: none; /* Remove default disc for custom icons */
+    margin: 10px 0 5px 0px; /* Adjusted margin */
+    padding: 0;
+}
+
+#vts_single_conversion_feedback ul ul, /* For nested lists in bulk summary */
+#vts_bulk_conversion_feedback ul ul {
+    list-style: none;
+    margin: 5px 0 5px 25px; /* Indent nested lists */
+    padding: 0;
+}
+
+
+#vts_single_conversion_feedback li,
+#vts_bulk_conversion_feedback li {
+    padding: 5px 0 5px 25px; /* Space for icon */
+    position: relative;
+    margin-bottom: 3px;
+    line-height: 1.5;
+}
+
+/* Dashicons for feedback list items */
+#vts_single_conversion_feedback li::before,
+#vts_bulk_conversion_feedback li::before {
+    font-family: dashicons;
+    position: absolute;
+    left: 0;
+    top: 6px; /* Adjust for vertical alignment */
+    font-size: 18px; /* Slightly larger icon */
+}
+
+/* Success messages */
+#vts_single_conversion_feedback li.vts-success,
+#vts_bulk_conversion_feedback li.vts-success,
+#vts_bulk_conversion_feedback ul ul li.vts-success { /* Deeper nested */
+    color: #227122; /* Darker green for text for better readability */
+}
+#vts_single_conversion_feedback li.vts-success::before,
+#vts_bulk_conversion_feedback li.vts-success::before {
+    content: "\f147"; /* Checkmark */
+    color: #46b450; /* WordPress success green for icon */
+}
+
+/* Error messages */
+#vts_single_conversion_feedback li.vts-error,
+#vts_bulk_conversion_feedback li.vts-error,
+#vts_bulk_conversion_feedback ul ul li.vts-error {
+    color: #a02424; /* Darker red for text */
+    font-weight: normal; /* Reset bold if previously set, let icon denote severity */
+}
+#vts_single_conversion_feedback li.vts-error::before,
+#vts_bulk_conversion_feedback li.vts-error::before {
+    content: "\f534"; /* Dashicon for error (cross/no) */
+    color: #dc3232; /* WordPress error red for icon */
+}
+
+/* Warning messages */
+#vts_single_conversion_feedback li.vts-warning,
+#vts_bulk_conversion_feedback li.vts-warning,
+#vts_bulk_conversion_feedback ul ul li.vts-warning {
+    color: #795516; /* Darker orange/brown for text */
+}
+#vts_single_conversion_feedback li.vts-warning::before,
+#vts_bulk_conversion_feedback li.vts-warning::before {
+    content: "\f534"; /* Dashicon for warning (alert sign) - \f348 is another option*/
+    content: "\f348"; 
+    color: #ffb900; /* WordPress warning yellow for icon */
+}
+
+/* Info messages */
+#vts_single_conversion_feedback li.vts-info,
+#vts_bulk_conversion_feedback li.vts-info,
+#vts_bulk_conversion_feedback ul ul li.vts-info {
+    color: #005a87; /* Darker blue for text */
+}
+#vts_single_conversion_feedback li.vts-info::before,
+#vts_bulk_conversion_feedback li.vts-info::before {
+    content: "\f348"; /* Dashicon for info (info sign) - \f348 is also good for general notice */
+    color: #00a0d2; /* WordPress info blue for icon */
+}
+
+/* Links within feedback */
+#vts_single_conversion_feedback li a,
+#vts_bulk_conversion_feedback li a {
+    text-decoration: underline;
+}
+
+
+/* --- Bulk Converter Page Specifics --- */
+#vts_bulk_converter_page .wp-list-table {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#vts_bulk_converter_page #vts_bulk_convert_selected_button,
+#vts_bulk_converter_page #vts_bulk_convert_selected_button_footer {
+    margin-right: 10px; /* Space next to spinner */
+}
+
+#vts_bulk_converter_page .spinner,
+#vts_single_converter_tool .spinner { /* Target both spinners */
+    float: none; 
+    vertical-align: middle;
+    margin-left: 5px; /* Keep some space from button */
+}
+
+/* --- Product Edit Page - Custom Tab Content --- */
+.woocommerce_options_panel #vts_single_converter_tool {
+    padding: 15px; /* Add some padding inside the panel */
+}
+
+.woocommerce_options_panel #vts_single_converter_tool p.form-field {
+    padding: 0 0 10px 0; /* Standard WP form field padding */
+    margin: 0;
+}
+.woocommerce_options_panel #vts_single_converter_tool p.description {
+    font-style: italic;
+    color: #646970; /* Standard WP description color */
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+/* Ensure our button within the panel looks consistent */
+.woocommerce_options_panel #vts_single_converter_tool #vts_convert_variations_button {
+    margin-right: 10px;
+}

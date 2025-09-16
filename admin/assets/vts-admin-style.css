@@ -1,0 +1,65 @@
+/* Existing styles from previous response... */
+#vts_conversion_feedback ul, #vts_single_conversion_feedback ul, #vts_bulk_conversion_feedback ul { /* Target all feedback uls */
+    list-style: disc;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+#vts_conversion_feedback li, #vts_single_conversion_feedback li, #vts_bulk_conversion_feedback li { /* Target all feedback lis */
+    padding: 3px 0;
+}
+
+#vts_conversion_feedback li.vts-success, 
+#vts_single_conversion_feedback li.vts-success,
+#vts_bulk_conversion_feedback li.vts-success,
+#vts_bulk_conversion_feedback ul ul li.vts-success { /* Deeper nested success for bulk */
+    color: green;
+}
+
+#vts_conversion_feedback li.vts-error,
+#vts_single_conversion_feedback li.vts-error,
+#vts_bulk_conversion_feedback li.vts-error,
+#vts_bulk_conversion_feedback ul ul li.vts-error {
+    color: red;
+    font-weight: bold;
+}
+
+#vts_conversion_feedback li.vts-warning,
+#vts_single_conversion_feedback li.vts-warning,
+#vts_bulk_conversion_feedback li.vts-warning,
+#vts_bulk_conversion_feedback ul ul li.vts-warning {
+    color: orange;
+}
+#vts_conversion_feedback li.vts-info,
+#vts_single_conversion_feedback li.vts-info,
+#vts_bulk_conversion_feedback li.vts-info,
+#vts_bulk_conversion_feedback ul ul li.vts-info {
+    color: #0073aa; /* WordPress blue */
+}
+
+#vts_conversion_feedback .notice,
+#vts_single_conversion_feedback .notice,
+#vts_bulk_conversion_feedback .notice {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left-width: 4px;
+    border-left-style: solid;
+}
+/* ... other notice styles ... */
+
+/* Styles for the bulk converter page */
+#vts_bulk_converter_page .wp-list-table {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#vts_bulk_converter_page .spinner {
+    float: none; /* Reset float if it was causing issues */
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+#vts_bulk_conversion_feedback ul ul { /* For nested lists in bulk feedback */
+    margin-top: 5px;
+    list-style: circle;
+}

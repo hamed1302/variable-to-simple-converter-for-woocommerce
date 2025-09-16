@@ -1,0 +1,623 @@
+# Persian translation for WooCommerce Variable to Simple Converter
+# Copyright (C) 2025 Your Name or Your Company
+# This file is distributed under the same license as the WooCommerce Variable to Simple Converter package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Variable to Simple Converter 1.0.4\n"
+"Report-Msgid-Bugs-To: YOUR_SUPPORT_URL_HERE\n"
+"POT-Creation-Date: 2025-05-26 18:00+0200\n"
+"PO-Revision-Date: 2025-05-26 18:00+0200\n"
+"Last-Translator: Your Name <your.email@example.com>\n"
+"Language-Team: Persian <LL@li.org>\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: AI Coding Partner\n"
+"X-Domain: woocommerce-variable-to-simple-converter\n"
+
+#: woocommerce-variable-to-simple-converter.php:37
+msgid ""
+"WooCommerce Variable to Simple Converter requires WooCommerce to be active. "
+"Please activate WooCommerce."
+msgstr ""
+"افزونه «مبدل محصولات متغیر به ساده ووکامرس» نیازمند فعال بودن ووکامرس است. "
+"لطفاً ووکامرس را فعال کنید."
+
+#: includes/class-vts-converter.php:216 includes/class-vts-converter.php:287
+msgid "Failed to save the new simple product."
+msgstr "خطا در ذخیره محصول ساده جدید."
+
+#: includes/class-vts-ajax-handler.php:30 includes/class-vts-ajax-handler.php:206
+msgid "You do not have permission to perform this action."
+msgstr "شما اجازه انجام این عملیات را ندارید."
+
+#: includes/class-vts-ajax-handler.php:36
+msgid "Invalid Product ID."
+msgstr "شناسه محصول نامعتبر است."
+
+#: includes/class-vts-ajax-handler.php:48 includes/class-vts-ajax-handler.php:92
+msgid "Product is not a variable product or not found."
+msgstr "محصول، یک محصول متغیر نیست یا یافت نشد."
+
+#: includes/class-vts-ajax-handler.php:58 includes/class-vts-ajax-handler.php:107
+msgid "This variable product has no variations to convert."
+msgstr "این محصول متغیر هیچ گونه‌ای برای تبدیل ندارد."
+
+#: includes/class-vts-ajax-handler.php:119 includes/class-vts-ajax-handler.php:72
+#, php-format
+msgid "Skipped invalid variation ID: %s."
+msgstr "از شناسه گونه نامعتبر صرف‌نظر شد: %s."
+
+#: includes/class-vts-ajax-handler.php:131 includes/class-vts-ajax-handler.php:83
+#, php-format
+msgid ""
+"Variation \"%1$s\" (#%2$s) was skipped. A simple product (#%3$s) converted "
+"from this variation already exists."
+msgstr ""
+"از گونه «%1$s» (شناسه: %2$s) صرف‌نظر شد. یک محصول ساده (شناسه: %3$s) که قبلاً از این "
+"گونه تبدیل شده، موجود است."
+
+#: includes/class-vts-ajax-handler.php:150 includes/class-vts-ajax-handler.php:102
+#, php-format
+msgid "Variation \"%1$s\" (#%2$s) converted successfully to \"%3$s\" (#%4$s)."
+msgstr "گونه «%1$s» (شناسه: %2$s) با موفقیت به محصول «%3$s» (شناسه: %4$s) تبدیل شد."
+
+#: includes/class-vts-ajax-handler.php:158 includes/class_vts-ajax-handler.php:110
+msgid "Unknown error during conversion."
+msgstr "خطای ناشناخته در طول تبدیل."
+
+#: includes/class-vts-ajax-handler.php:163 includes/class-vts-ajax-handler.php:115
+#, php-format
+msgid "Error converting variation \"%1$s\" (#%2$s): %3$s"
+msgstr "خطا در تبدیل گونه «%1$s» (شناسه: %2$s): %3$s"
+
+#: includes/class-vts-ajax-handler.php:174 includes/class-vts-ajax-handler.php:126
+#, php-format
+msgid "Exception converting variation \"%1$s\" (#%2$s): %3$s"
+msgstr "استثناء در تبدیل گونه «%1$s» (شناسه: %2$s): %3$s"
+
+#: includes/class-vts-ajax-handler.php:194
+#, php-format
+msgid "Original product \"%s\" status changed to Draft."
+msgstr "وضعیت محصول اصلی «%s» به پیش‌نویس تغییر یافت."
+
+#: includes/class-vts-ajax-handler.php:202
+#, php-format
+msgid "Original product \"%s\" status changed to Private."
+msgstr "وضعیت محصول اصلی «%s» به خصوصی تغییر یافت."
+
+#: includes/class-vts-ajax-handler.php:209
+#, php-format
+msgid "Original product \"%s\" (#%d) has been deleted."
+msgstr "محصول اصلی «%s» (شناسه: %d) حذف شد."
+
+#: includes/class-vts-ajax-handler.php:221
+#, php-format
+msgid "Conversion finished for \"%4$s\". Success: %d, Skipped: %d, Errors: %d."
+msgstr "فرایند تبدیل برای «%4$s» پایان یافت. موفق: %d، صرف‌نظر شده: %d، خطا: %d."
+
+#: includes/class-vts-ajax-handler.php:63
+msgid "No variations found."
+msgstr "هیچ گونه‌ای یافت نشد."
+
+#: includes/class-vts-ajax-handler.php:240
+msgid "You do not have permission to perform this bulk action."
+msgstr "شما اجازه انجام این عملیات گروهی را ندارید."
+
+#: includes/class-vts-ajax-handler.php:252
+msgid "No product IDs provided for this batch."
+msgstr "هیچ شناسه محصولی برای این دسته ارائه نشده است."
+
+#: includes/class-vts-ajax-handler.php:279
+#, php-format
+msgid "Batch processed: %d product(s). Variations converted: %d. Skipped: %d. Errors in variations: %d."
+msgstr "دسته پردازش شد: %d محصول. گونه‌های تبدیل شده: %d. صرف‌نظر شده: %d. خطا در گونه‌ها: %d."
+
+#: admin/class-vts-admin.php:44 admin/class-vts-admin.php:50 admin/class-vts-admin.php:150
+msgid "Variation Converter"
+msgstr "مبدل گونه‌ها"
+
+#: admin/class-vts-admin.php:55 admin/class-vts-admin.php:56 admin/class-vts-admin.php:198
+msgid "Bulk Converter"
+msgstr "مبدل گروهی"
+
+#: admin/class-vts-admin.php:71 admin/class-vts-admin.php:64
+msgid "Conversion Log"
+msgstr "گزارش تبدیل‌ها"
+
+#: admin/class-vts-admin.php:101
+msgid "Converting..."
+msgstr "در حال تبدیل..."
+
+#: admin/class-vts-admin.php:103 admin/class-vts-admin.php:220 admin/class-vts-admin.php:294 admin/class-vts-admin.php:345
+msgid "Convert This Product's Variations to Simple Products"
+msgstr "تبدیل گونه‌های این محصول به محصولات ساده"
+
+#: admin/class-vts-admin.php:104
+msgid ""
+"Are you sure you want to convert all variations of this product to simple "
+"products? This action cannot be undone easily for this product."
+msgstr ""
+"آیا مطمئن هستید که می‌خواهید تمام گونه‌های این محصول را به محصولات ساده تبدیل "
+"کنید؟ این عمل به راحتی برای این محصول قابل بازگشت نیست."
+
+#: admin/class-vts-admin.php:105
+msgid "Conversion Process Complete"
+msgstr "فرایند تبدیل کامل شد"
+
+#: admin/class-vts-admin.php:106
+msgid "Edit new product"
+msgstr "ویرایش محصول جدید"
+
+#: admin/class-vts-admin.php:107 admin/class-vts-admin.php:141
+msgid "An error occurred."
+msgstr "خطایی رخ داد."
+
+#: admin/class-vts-admin.php:108
+msgid "Original Product Deleted"
+msgstr "محصول اصلی حذف شد"
+
+#: admin/class-vts-admin.php:128
+msgid "Preparing to convert selected products..."
+msgstr "در حال آماده‌سازی برای تبدیل محصولات انتخاب شده..."
+
+#: admin/class-vts-admin.php:129 admin/class-vts-admin.php:213 admin/class-vts-admin.php:346
+msgid "Convert Selected Products to Simple Products"
+msgstr "تبدیل محصولات انتخاب شده به محصولات ساده"
+
+#: admin/class-vts-admin.php:130
+msgid "Please select at least one product to convert."
+msgstr "لطفاً حداقل یک محصول برای تبدیل انتخاب کنید."
+
+#: admin/class-vts-admin.php:131
+msgid ""
+"Are you sure you want to convert variations for all selected products? This "
+"action will be performed on multiple products."
+msgstr ""
+"آیا مطمئن هستید که می‌خواهید گونه‌های تمام محصولات انتخاب شده را تبدیل کنید؟ "
+"این عمل روی چندین محصول انجام خواهد شد."
+
+#: admin/class-vts-admin.php:132 admin/class-vts-admin.php:149
+msgid "Overall Conversion Summary"
+msgstr "خلاصه کلی تبدیل"
+
+#: admin/class-vts-admin.php:133 admin/class-vts-admin.php:143
+msgid "An error occurred during bulk processing."
+msgstr "خطایی در طول پردازش گروهی رخ داد."
+
+#: admin/class-vts-admin.php:134 admin/class-vts-admin.php:144
+msgid "Edit Product"
+msgstr "ویرایش محصول"
+
+#: admin/class-vts-admin.php:135
+#, php-format
+msgid "Processing batch {current_batch_num} of {total_batches_num}..."
+msgstr "در حال پردازش دسته {current_batch_num} از {total_batches_num}..."
+
+#: admin/class-vts-admin.php:136 admin/class-vts-admin.php:150
+#, php-format
+msgid "Processed {processed_count} of {total_count} products."
+msgstr "{processed_count} از {total_count} محصول پردازش شد."
+
+#: admin/class-vts-admin.php:137 admin/class-vts-admin.php:151
+msgid "All batches processed! Review the results below."
+msgstr "تمام دسته‌ها پردازش شدند! نتایج را در زیر بررسی کنید."
+
+#: admin/class-vts-admin.php:138
+msgid ""
+"A batch failed to process. Please check your server error logs or the "
+"browser console for more details and try again. If the problem persists, "
+"contact support."
+msgstr ""
+"پردازش یک دسته با خطا مواجه شد. لطفاً لاگ‌های خطای سرور یا کنسول مرورگر خود "
+"را برای جزئیات بیشتر بررسی کرده و دوباره تلاش کنید. اگر مشکل ادامه داشت، با "
+"پشتیبانی تماس بگیرید."
+
+#: admin/class-vts-admin.php:139
+msgid "Starting conversion process..."
+msgstr "شروع فرایند تبدیل..."
+
+#: admin/class-vts-admin.php:140
+msgid "Cancelling conversion..."
+msgstr "در حال لغو تبدیل..."
+
+#: admin/class-vts-admin.php:141
+msgid "Conversion cancelled by user."
+msgstr "تبدیل توسط کاربر لغو شد."
+
+#: admin/class-vts-admin.php:142 admin/class-vts-admin.php:216
+msgid "Cancel Batch Process"
+msgstr "لغو پردازش دسته‌ای"
+
+#: admin/class-vts-admin.php:143
+msgid "Processing... Please Wait"
+msgstr "در حال پردازش... لطفاً صبر کنید"
+
+#: admin/class-vts-admin.php:145
+msgid "Total Variations Successfully Converted"
+msgstr "مجموع گونه‌های با موفقیت تبدیل شده"
+
+#: admin/class-vts-admin.php:146
+msgid "Total Variations Skipped (duplicates, etc.)"
+msgstr "مجموع گونه‌های صرف‌نظر شده (تکراری و غیره)"
+
+#: admin/class-vts-admin.php:147
+msgid "Total Errors During Variation Conversion"
+msgstr "مجموع خطاها در طول تبدیل گونه"
+
+#: admin/class-vts-admin.php:148
+msgid "Total Products Fully Processed"
+msgstr "مجموع محصولات کاملاً پردازش شده"
+
+#: admin/class-vts-admin.php:149
+msgid "Total Products Failed (product or batch error)"
+msgstr "مجموع محصولات ناموفق (خطای محصول یا دسته)"
+
+#: admin/class-vts-admin.php:167 admin/class-vts-admin.php:219
+msgid "Convert to Simple Products"
+msgstr "تبدیل به محصولات ساده"
+
+#: admin/class-vts-admin.php:173
+msgid ""
+"Click this button to convert each variation of this product into a new, "
+"individual simple product. The new products will inherit data like price, "
+"SKU, images, and attributes from their source variation."
+msgstr ""
+"روی این دکمه کلیک کنید تا هر گونه از این محصول به یک محصول ساده جدید و مجزا "
+"تبدیل شود. محصولات جدید داده‌هایی مانند قیمت، شناسه محصول، تصاویر و ویژگی‌ها "
+"را از گونه اصلی خود به ارث خواهند برد."
+
+#: admin/class-vts-admin.php:176
+msgid ""
+"This tool is only available for Variable Products. Once you set the product "
+"type to \"Variable\" and save, this tool will be active."
+msgstr ""
+"این ابزار فقط برای محصولات متغیر در دسترس است. پس از اینکه نوع محصول را به "
+"«متغیر» تغییر دادید و ذخیره کردید، این ابزار فعال خواهد شد."
+
+#: admin/class-vts-admin.php:186 admin/class-vts-admin.php:397
+msgid "Bulk Variation to Simple Product Converter"
+msgstr "مبدل گروهی محصولات متغیر به ساده"
+
+#: admin/class-vts-admin.php:187
+msgid ""
+"Select variable products from the list below to convert their variations "
+"into individual simple products."
+msgstr ""
+"محصولات متغیر را از لیست زیر انتخاب کنید تا گونه‌های آنها به محصولات ساده "
+"مجزا تبدیل شوند."
+
+#: admin/class-vts-admin.php:197 admin/class-vts-admin.php:234
+msgid "Filters"
+msgstr "فیلترها"
+
+#: admin/class-vts-admin.php:201 admin/class-vts-admin.php:238
+msgid "Search Product Name"
+msgstr "جستجوی نام محصول"
+
+#: admin/class-vts-admin.php:207 admin/class-vts-admin.php:244
+msgid "Filter by Category"
+msgstr "فیلتر بر اساس دسته‌بندی"
+
+#: admin/class-vts-admin.php:210 admin/class-vts-admin.php:247
+msgid "All Categories"
+msgstr "همه دسته‌بندی‌ها"
+
+#: admin/class-vts-admin.php:222 admin/class-vts-admin.php:259
+msgid "Filter by Stock Status"
+msgstr "فیلتر بر اساس وضعیت موجودی"
+
+#: admin/class-vts-admin.php:226 admin/class-vts-admin.php:263
+msgid "All Stock Statuses"
+msgstr "همه وضعیت‌های موجودی"
+
+#: admin/class-vts-admin.php:227 admin/class-vts-admin.php:264
+msgid "In stock"
+msgstr "موجود در انبار"
+
+#: admin/class-vts-admin.php:228 admin/class-vts-admin.php:265
+msgid "Out of stock"
+msgstr "ناموجود"
+
+#: admin/class-vts-admin.php:229 admin/class-vts-admin.php:266
+msgid "On backorder"
+msgstr "پیش‌سفارش"
+
+#: admin/class-vts-admin.php:235 admin/class-vts-admin.php:272
+msgid "Apply Filters"
+msgstr "اعمال فیلترها"
+
+#: admin/class-vts-admin.php:236 admin/class-vts-admin.php:273
+msgid "Clear Filters"
+msgstr "پاک کردن فیلترها"
+
+#: admin/class-vts-admin.php:266 admin/class-vts-admin.php:291 admin/class-vts-admin.php:303 admin/class-vts-admin.php:359
+msgid "Select All"
+msgstr "انتخاب همه"
+
+#: admin/class-vts-admin.php:267 admin/class-vts-admin.php:304 admin/class-vts-admin.php:284 admin/class-vts-admin.php:337
+msgid "Name"
+msgstr "نام"
+
+#: admin/class-vts-admin.php:268 admin/class-vts-admin.php:305 admin/class-vts-admin.php:285 admin/class-vts-admin.php:338
+msgid "SKU"
+msgstr "شناسه محصول"
+
+#: admin/class-vts-admin.php:269 admin/class-vts-admin.php:306 admin/class-vts-admin.php:286 admin/class-vts-admin.php:339
+msgid "Variations"
+msgstr "گونه‌ها"
+
+#: admin/class-vts-admin.php:270 admin/class-vts-admin.php:307 admin/class-vts-admin.php:287 admin/class-vts-admin.php:340
+msgid "Status"
+msgstr "وضعیت"
+
+#: admin/class-vts-admin.php:283
+#, php-format
+msgid "Select %s"
+msgstr "%s را انتخاب کنید"
+
+#: admin/class-vts-admin.php:286
+#, php-format
+msgid "“%s” (Edit)"
+msgstr "«%s» (ویرایش)"
+
+#: admin/class-vts-admin.php:313 admin/class-vts-admin.php:365
+msgid "No variable products found matching your filter criteria."
+msgstr "هیچ محصول متغیری با معیارهای فیلتر شما یافت نشد."
+
+#: admin/class-vts-admin.php:333 admin/class-vts-admin.php:387
+msgid "You do not have sufficient permissions to access this page."
+msgstr "شما مجوز کافی برای دسترسی به این صفحه را ندارید."
+
+#: admin/class-vts-admin.php:339 admin/class-vts-admin.php:393
+msgid "This log shows the history of variable product to simple product conversions."
+msgstr "این گزارش تاریخچه تبدیل محصولات متغیر به محصولات ساده را نشان می‌دهد."
+
+#: admin/class-vts-settings.php:37 admin/class-vts-settings.php:60
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: admin/class-vts-settings.php:59
+msgid "Converter Settings"
+msgstr "تنظیمات مبدل"
+
+#: admin/class-vts-settings.php:81
+msgid "General Settings"
+msgstr "تنظیمات عمومی"
+
+#: admin/class-vts-settings.php:89
+msgid "Plugin Display Language"
+msgstr "زبان نمایش افزونه"
+
+#: admin/class-vts-settings.php:102
+msgid "WordPress Default"
+msgstr "پیش‌فرض وردپرس"
+
+#: admin/class-vts-settings.php:103
+msgid "English (en_US)"
+msgstr "انگلیسی (en_US)"
+
+#: admin/class-vts-settings.php:104
+msgid "فارسی (Persian - fa_IR)"
+msgstr "فارسی (Persian - fa_IR)"
+
+#: admin/class-vts-settings.php:108
+msgid ""
+"Choose the language for this plugin's interface. \"WordPress Default\" will "
+"use your site's active language if a translation is available."
+msgstr ""
+"زبان رابط کاربری این افزونه را انتخاب کنید. «پیش‌فرض وردپرس» در صورت موجود بودن "
+"ترجمه، از زبان فعال سایت شما استفاده خواهد کرد."
+
+#: admin/class-vts-settings.php:92 admin/class-vts-settings.php:111
+msgid "Action on Original Variable Product"
+msgstr "اقدام روی محصول متغیر اصلی"
+
+#: admin/class-vts-settings.php:163
+msgid "Do Nothing"
+msgstr "هیچ کاری نکن"
+
+#: admin/class-vts-settings.php:164
+msgid "Change Status to Draft"
+msgstr "تغییر وضعیت به پیش‌نویس"
+
+#: admin/class-vts-settings.php:165
+msgid "Change Status to Private"
+msgstr "تغییر وضعیت به خصوصی"
+
+#: admin/class-vts-settings.php:166
+msgid "Delete (Caution: Data Loss!)"
+msgstr "حذف (احتیاط: از دست رفتن داده!)"
+
+#: admin/class-vts-settings.php:169
+msgid ""
+"What should happen to the original variable product after all its "
+"variations are processed?"
+msgstr "پس از پردازش تمام گونه‌های محصول متغیر اصلی، چه اتفاقی برای آن بیفتد؟"
+
+#: admin/class-vts-settings.php:171
+msgid "Deleting the original product is irreversible."
+msgstr "حذف محصول اصلی غیرقابل بازگشت است."
+
+#: admin/class-vts-settings.php:95 admin/class-vts-settings.php:114
+msgid "New Simple Product Status"
+msgstr "وضعیت محصول ساده جدید"
+
+#: admin/class-vts-settings.php:180
+msgid "Published"
+msgstr "منتشر شده"
+
+#: admin/class-vts-settings.php:181
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+#: admin/class-vts-settings.php:182
+msgid "Pending Review"
+msgstr "در انتظار بررسی"
+
+#: admin/class-vts-settings.php:184
+msgid "Default status for newly created simple products."
+msgstr "وضعیت پیش‌فرض برای محصولات ساده تازه ایجاد شده."
+
+#: admin/class-vts-settings.php:119
+msgid "Data Migration Settings"
+msgstr "تنظیمات انتقال داده"
+
+#: admin/class-vts-settings.php:122
+msgid "Control how data is transferred from variations to new simple products."
+msgstr "نحوه انتقال داده‌ها از گونه‌ها به محصولات ساده جدید را کنترل کنید."
+
+#: admin/class-vts-settings.php:125
+msgid "New Product Name Format"
+msgstr "فرمت نام محصول جدید"
+
+#: admin/class-vts-settings.php:236
+msgid "Parent Name - Attributes (e.g., T-Shirt - Color: Blue)"
+msgstr "نام والد - ویژگی‌ها (مثال: تی‌شرت - رنگ: آبی)"
+
+#: admin/class-vts-settings.php:237
+msgid "Parent Name Only (e.g., T-Shirt)"
+msgstr "فقط نام والد (مثال: تی‌شرت)"
+
+#: admin/class-vts-settings.php:238
+msgid "Attributes Only (e.g., Color: Blue - Size: Large)"
+msgstr "فقط ویژگی‌ها (مثال: رنگ: آبی - اندازه: بزرگ)"
+
+#: admin/class-vts-settings.php:239
+msgid "Parent Name (Attributes) (e.g., T-Shirt (Color: Blue))"
+msgstr "نام والد (ویژگی‌ها) (مثال: تی‌شرت (رنگ: آبی))"
+
+#: admin/class-vts-settings.php:241
+msgid "Select how the name for the new simple products should be constructed."
+msgstr "نحوه ساخت نام برای محصولات ساده جدید را انتخاب کنید."
+
+#: admin/class-vts-settings.php:128
+msgid "Main Description Content"
+msgstr "محتوای توضیحات اصلی"
+
+#: admin/class-vts-settings.php:250
+msgid "Use Variation Description (fallback to Parent if empty)"
+msgstr "استفاده از توضیحات گونه (در صورت خالی بودن، استفاده از توضیحات والد)"
+
+#: admin/class-vts-settings.php:251
+msgid "Use Variation Description Only (can be empty)"
+msgstr "فقط استفاده از توضیحات گونه (می‌تواند خالی باشد)"
+
+#: admin/class-vts-settings.php:252
+msgid "Always Use Parent Description"
+msgstr "همیشه از توضیحات والد استفاده شود"
+
+#: admin/class-vts-settings.php:253
+msgid "Leave Main Description Empty"
+msgstr "توضیحات اصلی خالی بماند"
+
+#: admin/class-vts-settings.php:255
+msgid "Select the source for the main description of the new simple products."
+msgstr "منبع توضیحات اصلی محصولات ساده جدید را انتخاب کنید."
+
+#: admin/class-vts-settings.php:131
+msgid "Short Description Content"
+msgstr "محتوای توضیحات کوتاه"
+
+#: admin/class-vts-settings.php:264
+msgid "Use Parent's Short Description"
+msgstr "استفاده از توضیحات کوتاه والد"
+
+#: admin/class-vts-settings.php:265
+msgid "Leave Short Description Empty"
+msgstr "توضیحات کوتاه خالی بماند"
+
+#: admin/class-vts-settings.php:266
+msgid "Use Variation's Main Description as Short Description"
+msgstr "استفاده از توضیحات اصلی گونه به عنوان توضیحات کوتاه"
+
+#: admin/class-vts-settings.php:268
+msgid "Select the source for the short description of the new simple products."
+msgstr "منبع توضیحات کوتاه محصولات ساده جدید را انتخاب کنید."
+
+#: admin/class-vts-settings.php:136
+msgid "SKU Settings"
+msgstr "تنظیمات شناسه محصول"
+
+#: admin/class-vts-settings.php:139
+msgid ""
+"These settings apply if a variation SKU is empty or if you need to ensure "
+"unique SKUs for the new simple products."
+msgstr ""
+"این تنظیمات در صورتی اعمال می‌شوند که شناسه محصول گونه خالی باشد یا نیاز به "
+"اطمینان از یکتا بودن شناسه‌های محصولات ساده جدید باشد."
+
+#: admin/class-vts-settings.php:142
+msgid "SKU Prefix for new products"
+msgstr "پیشوند شناسه محصول برای محصولات جدید"
+
+#: admin/class-vts-settings.php:149
+msgid "Prefix for generated SKUs (e.g., if variation SKU is empty)."
+msgstr "پیشوند برای شناسه‌های محصول تولید شده (مثلاً اگر شناسه محصول گونه خالی باشد)."
+
+#: admin/class-vts-settings.php:145
+msgid "SKU Suffix for new products"
+msgstr "پسوند شناسه محصول برای محصولات جدید"
+
+#: admin/class-vts-settings.php:152
+msgid ""
+"Suffix for generated SKUs (e.g., to ensure uniqueness). Example: \"-SC\" "
+"for Simple Converted."
+msgstr ""
+"پسوند برای شناسه‌های محصول تولید شده (مثلاً برای اطمینان از یکتایی). مثال: "
+"«-SC» برای «ساده تبدیل شده»."
+
+#: admin/class-vts-settings.php:122
+msgid ""
+"Warning: Selecting \"Delete\" for the original variable product is a "
+"destructive action and cannot be undone. Please be cautious."
+msgstr ""
+"هشدار: انتخاب گزینه «حذف» برای محصول متغیر اصلی یک اقدام مخرب است و قابل "
+"بازگشت نیست. لطفاً محتاط باشید."
+
+#: admin/class-vts-conversion-log-list-table.php:22
+msgid "Conversion Log Entry"
+msgstr "رکورد گزارش تبدیل"
+
+#: admin/class-vts-conversion-log-list-table.php:23
+msgid "Conversion Log Entries"
+msgstr "رکوردهای گزارش تبدیل"
+
+#: admin/class-vts-conversion-log-list-table.php:33
+msgid "Log ID"
+msgstr "شناسه گزارش"
+
+#: admin/class-vts-conversion-log-list-table.php:34
+msgid "Time"
+msgstr "زمان"
+
+#: admin/class-vts-conversion-log-list-table.php:35 admin/class-vts-conversion-log-list-table.php:90
+msgid "User"
+msgstr "کاربر"
+
+#: admin/class-vts-conversion-log-list-table.php:36
+msgid "Original Variable Product"
+msgstr "محصول متغیر اصلی"
+
+#: admin/class-vts-conversion-log-list-table.php:37
+msgid "Variation"
+msgstr "گونه"
+
+#: admin/class-vts-conversion-log-list-table.php:38
+msgid "New Simple Product"
+msgstr "محصول ساده جدید"
+
+#: admin/class-vts-conversion-log-list-table.php:39 admin/class-vts-conversion-log-list-table.php:144
+msgid "Status"
+msgstr "وضعیت"
+
+#: admin/class-vts-conversion-log-list-table.php:40
+msgid "Message"
+msgstr "پیام"
+
+#: admin/class-vts-conversion-log-list-table.php:93 admin/class-vts-conversion-log-list-table.php:108 admin/class-vts-conversion-log-list-table.php:123
+msgid "N/A"
+msgstr "نامشخص"
